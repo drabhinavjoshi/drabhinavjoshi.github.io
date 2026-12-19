@@ -1,0 +1,20 @@
+{
+  "_readme": "Tag colours. Key = tag text (case-insensitive). Value = preset (green, blue, purple, amber, red, teal, pink, indigo, gray) or any CSS colour like #16a34a. Tags not listed stay neutral. Add \"_default\" to colour all unlisted tags.",
+
+  "Research Methodology": "green",
+  "Tooling": "blue",
+  "PhD Life": "amber",
+  "Deep Learning": "purple",
+
+  "Preprint": "teal",
+  "Under review": "amber",
+  "In preparation": "gray",
+
+  "theory": "indigo",
+  "optimization": "blue",
+  "generalization": "purple",
+  "learning dynamics": "teal",
+
+  "Python": "#3b9ae1",
+  "PyTorch": "#ee4c2c"
+}

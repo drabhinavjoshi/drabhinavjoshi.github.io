@@ -1,0 +1,128 @@
+[
+  {
+    "show": true,
+    "title": "Experiment Tracker",
+    "subtitle": "A tiny dashboard for runs, metrics and configs.",
+    "points": [
+      "Logs metrics and hyper-parameters per run",
+      "Compares runs side by side"
+    ],
+    "tech": [
+      "Python",
+      "Flask",
+      "SQLite"
+    ],
+    "links": {
+      "demo": "#",
+      "source": "#"
+    },
+    "preview": "assets/previews/project-1.jpg"
+  },
+  {
+    "show": true,
+    "title": "Dataset Curation Toolkit",
+    "subtitle": "Scripts to clean, split and version datasets.",
+    "points": [
+      "Deduplication and split-integrity checks",
+      "Reproducible, versioned snapshots"
+    ],
+    "tech": [
+      "Python",
+      "Pandas"
+    ],
+    "links": {
+      "demo": "#",
+      "source": "#"
+    },
+    "preview": "assets/previews/project-2.jpg"
+  },
+  {
+    "show": true,
+    "title": "Learning-Curve Explorer",
+    "subtitle": "Interactive view of training and validation curves.",
+    "points": [
+      "Overlays multiple runs",
+      "Extrapolates from partial curves"
+    ],
+    "tech": [
+      "JavaScript",
+      "D3"
+    ],
+    "links": {
+      "demo": "#",
+      "source": "#"
+    },
+    "preview": "assets/previews/project-3.jpg"
+  },
+  {
+    "show": true,
+    "title": "Lightweight Training Harness",
+    "subtitle": "A minimal loop for quick model experiments.",
+    "points": [
+      "Config-driven training",
+      "Checkpointing and resume"
+    ],
+    "tech": [
+      "Python",
+      "PyTorch"
+    ],
+    "links": {
+      "demo": "#",
+      "source": "#"
+    },
+    "preview": "assets/previews/project-4.jpg"
+  },
+  {
+    "show": true,
+    "title": "Paper Notes Organizer",
+    "subtitle": "A local tool to tag and search reading notes.",
+    "points": [
+      "Full-text search over notes",
+      "Tag-based thematic clusters"
+    ],
+    "tech": [
+      "TypeScript",
+      "SQLite"
+    ],
+    "links": {
+      "demo": "#",
+      "source": "#"
+    },
+    "preview": "assets/previews/project-5.jpg"
+  },
+  {
+    "show": true,
+    "title": "Gradient Visualizer",
+    "subtitle": "Plots gradient statistics during training.",
+    "points": [
+      "Per-layer gradient norms",
+      "Detects vanishing / exploding signals"
+    ],
+    "tech": [
+      "Python",
+      "Matplotlib"
+    ],
+    "links": {
+      "demo": "#",
+      "source": "#"
+    },
+    "preview": "assets/previews/project-6.jpg"
+  },
+  {
+    "show": true,
+    "title": "Benchmark Runner",
+    "subtitle": "Batch-runs models across standard benchmarks.",
+    "points": [
+      "One-command sweeps",
+      "Aggregated result tables"
+    ],
+    "tech": [
+      "Python"
+    ],
+    "links": {
+      "demo": "#",
+      "source": "#"
+    },
+    "preview": "assets/previews/project-7.jpg"
+  }
+]

@@ -1,0 +1,109 @@
+[
+  {
+    "show": true,
+    "title": "On the Convergence of Gradient Flows in Wide Networks",
+    "authors": "A. Joshi",
+    "venue": "Working paper",
+    "year": "2026",
+    "status": "Preprint",
+    "links": {
+      "arxiv": "#",
+      "code": "#"
+    },
+    "preview": "assets/previews/paper-1.jpg",
+    "tags": [
+      "optimization",
+      "theory"
+    ]
+  },
+  {
+    "show": true,
+    "title": "Spectral Perspectives on Generalization",
+    "authors": "A. Joshi, et al.",
+    "venue": "Working paper",
+    "year": "2026",
+    "status": "Under review",
+    "links": {
+      "pdf": "#"
+    },
+    "preview": "assets/previews/paper-2.jpg",
+    "tags": [
+      "generalization"
+    ]
+  },
+  {
+    "show": true,
+    "title": "Data-Efficient Learning under Distribution Shift",
+    "authors": "A. Joshi",
+    "venue": "Working paper",
+    "year": "2026",
+    "status": "Preprint",
+    "links": {
+      "arxiv": "#"
+    },
+    "preview": "assets/previews/paper-3.jpg",
+    "tags": [
+      "robustness",
+      "data-efficiency"
+    ]
+  },
+  {
+    "show": true,
+    "title": "Implicit Regularization in Deep Models: A Short Study",
+    "authors": "A. Joshi",
+    "venue": "Note",
+    "year": "2026",
+    "status": "In preparation",
+    "links": {},
+    "preview": "assets/previews/paper-4.jpg",
+    "tags": [
+      "theory"
+    ]
+  },
+  {
+    "show": true,
+    "title": "Measuring Feature-Learning Dynamics",
+    "authors": "A. Joshi, et al.",
+    "venue": "Working paper",
+    "year": "2026",
+    "status": "Under review",
+    "links": {
+      "arxiv": "#",
+      "code": "#"
+    },
+    "preview": "assets/previews/paper-5.jpg",
+    "tags": [
+      "learning dynamics"
+    ]
+  },
+  {
+    "show": true,
+    "title": "Robust Training with Limited Supervision",
+    "authors": "A. Joshi",
+    "venue": "Working paper",
+    "year": "2026",
+    "status": "Preprint",
+    "links": {
+      "pdf": "#"
+    },
+    "preview": "assets/previews/paper-6.jpg",
+    "tags": [
+      "semi-supervised"
+    ]
+  },
+  {
+    "show": true,
+    "title": "Benchmarks for Learning-Curve Extrapolation",
+    "authors": "A. Joshi",
+    "venue": "Dataset & report",
+    "year": "2026",
+    "status": "In preparation",
+    "links": {
+      "code": "#"
+    },
+    "preview": "assets/previews/paper-7.jpg",
+    "tags": [
+      "benchmark"
+    ]
+  }
+]

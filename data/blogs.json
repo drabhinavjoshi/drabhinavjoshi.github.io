@@ -1,0 +1,82 @@
+[
+  {
+    "show": true,
+    "title": "How to Do a Literature Review",
+    "subtitle": "A Practical Guide for Early PhD Students",
+    "date": "02-02-2026",
+    "category": "Research Methodology",
+    "file": "finding_research_problem.md",
+    "url": "",
+    "preview": "assets/previews/blog-0.jpg"
+  },
+  {
+    "show": true,
+    "title": "Reading Papers Without Drowning",
+    "subtitle": "A three-pass system for staying afloat in the literature.",
+    "date": "15-01-2026",
+    "category": "Research Methodology",
+    "file": "finding_research_problem.md",
+    "url": "",
+    "preview": "assets/previews/blog-1.jpg"
+  },
+  {
+    "show": true,
+    "title": "Setting Up a Reproducible ML Workflow",
+    "subtitle": "Environments, seeds, and configs that survive review.",
+    "date": "03-03-2026",
+    "category": "Tooling",
+    "file": "finding_research_problem.md",
+    "url": "",
+    "preview": "assets/previews/blog-2.jpg"
+  },
+  {
+    "show": true,
+    "title": "What I Wish I Knew in Year One",
+    "subtitle": "Small habits that compound across a PhD.",
+    "date": "20-03-2026",
+    "category": "PhD Life",
+    "file": "finding_research_problem.md",
+    "url": "",
+    "preview": "assets/previews/blog-3.jpg"
+  },
+  {
+    "show": true,
+    "title": "Notes on Optimization Intuition",
+    "subtitle": "Building a feel for why training behaves as it does.",
+    "date": "28-04-2026",
+    "category": "Deep Learning",
+    "file": "finding_research_problem.md",
+    "url": "",
+    "preview": "assets/previews/blog-4.jpg"
+  },
+  {
+    "show": true,
+    "title": "Keeping a Research Journal",
+    "subtitle": "Turning scattered notes into a research thread.",
+    "date": "12-05-2026",
+    "category": "Research Methodology",
+    "file": "finding_research_problem.md",
+    "url": "",
+    "preview": "assets/previews/blog-5.jpg"
+  },
+  {
+    "show": true,
+    "title": "From Idea to Experiment",
+    "subtitle": "A checklist for going from a question to a clean run.",
+    "date": "05-06-2026",
+    "category": "Research Methodology",
+    "file": "finding_research_problem.md",
+    "url": "",
+    "preview": "assets/previews/blog-6.jpg"
+  },
+  {
+    "show": true,
+    "title": "A Minimal LaTeX Setup",
+    "subtitle": "A lightweight template for papers and notes.",
+    "date": "22-07-2026",
+    "category": "Tooling",
+    "file": "finding_research_problem.md",
+    "url": "",
+    "preview": "assets/previews/blog-7.jpg"
+  }
+]

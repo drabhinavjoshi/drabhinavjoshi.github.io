@@ -1,0 +1,65 @@
+[
+  {
+    "show": true,
+    "title": "Institute PhD Fellowship",
+    "subtitle": "SVNIT Surat",
+    "year": "2025",
+    "icon": "✦",
+    "preview": "",
+    "link": ""
+  },
+  {
+    "show": true,
+    "title": "Best Paper Award (Sample)",
+    "subtitle": "Workshop on Learning Dynamics",
+    "year": "2026",
+    "icon": "◉",
+    "preview": "",
+    "link": ""
+  },
+  {
+    "show": true,
+    "title": "Travel Grant (Sample)",
+    "subtitle": "National ML Symposium",
+    "year": "2026",
+    "icon": "★",
+    "preview": "",
+    "link": ""
+  },
+  {
+    "show": true,
+    "title": "Reviewer Recognition (Sample)",
+    "subtitle": "ML Conference",
+    "year": "2026",
+    "icon": "✧",
+    "preview": "",
+    "link": ""
+  },
+  {
+    "show": true,
+    "title": "Merit Scholarship (Sample)",
+    "subtitle": "B.Tech",
+    "year": "2021",
+    "icon": "❖",
+    "preview": "",
+    "link": ""
+  },
+  {
+    "show": true,
+    "title": "Hackathon Finalist (Sample)",
+    "subtitle": "University Hackathon",
+    "year": "2022",
+    "icon": "▲",
+    "preview": "",
+    "link": ""
+  },
+  {
+    "show": true,
+    "title": "Academic Excellence (Sample)",
+    "subtitle": "Department of CSE",
+    "year": "2023",
+    "icon": "●",
+    "preview": "",
+    "link": ""
+  }
+]
