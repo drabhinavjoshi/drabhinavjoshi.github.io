@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Abhinav Joshi — PhD researcher in artificial intelligence and learning dynamics at SVNIT Surat. Research, writing, and academic profile." />
+  <title>Abhinav Joshi</title>
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <meta property="og:title" content="Abhinav Joshi — PhD Researcher" />
+  <meta property="og:description" content="PhD researcher in artificial intelligence and learning dynamics at SVNIT Surat." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://abhinavjoshi1.github.io/info/" />
+  <meta property="og:image" content="https://abhinavjoshi1.github.io/info/assets/og-default.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v=8" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Abhinav Joshi",
+    "url": "https://abhinavjoshi1.github.io/info/",
+    "jobTitle": "PhD Researcher",
+    "affiliation": { "@type": "Organization", "name": "SVNIT Surat" },
+    "sameAs": [
+      "https://github.com/abhinavjoshicse",
+      "https://www.linkedin.com/in/abhinavjoshi05/"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- HEADER -->
+  <header class="site-head">
+    <a class="brand" href="#top" aria-label="Abhinav Joshi — home">
+      <svg class="brand-mark" viewBox="0 0 46 30" aria-hidden="true">
+        <path d="M8 22 L23 7 L38 20" />
+        <circle cx="8" cy="22" r="3.1" />
+        <circle class="node-fill" cx="23" cy="7" r="3.6" />
+        <circle cx="38" cy="20" r="3.1" />
+      </svg>
+      <span class="brand-name">Abhinav&nbsp;Joshi</span>
+    </a>
+
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#research">Research</a>
+      <a href="#blogs">Blogs</a>
+      <a href="#projects">Projects</a>
+      <a href="#honors">Honors</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">◐</button>
+  </header>
+
+  <main id="main">
+    <span id="top"></span>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <canvas id="hero-field" aria-hidden="true"></canvas>
+      <div class="hero-inner">
+        <div class="hero-text">
+        <svg class="mark" viewBox="0 0 60 34" aria-hidden="true">
+          <path d="M9 26 L24 9 L39 22 L51 12" />
+          <circle cx="9" cy="26" r="3.4" />
+          <circle class="node-fill" cx="24" cy="9" r="4" />
+          <circle cx="39" cy="22" r="3.4" />
+          <circle cx="51" cy="12" r="3" />
+        </svg>
+
+        <p class="eyebrow">PhD Researcher · SVNIT Surat</p>
+        <h1>Abhinav Joshi</h1>
+        <p class="lede">
+          I work in artificial intelligence and learning dynamics — studying
+          how machine-learning models learn, and how to make them more
+          reliable and data-efficient.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn" href="#">Google Scholar</a>
+          <a class="btn" href="#">ORCID</a>
+          <a class="btn" href="#">ResearchGate</a>
+          <a class="btn" href="#">Curriculum Vitae</a>
+        </div>
+
+        <p class="hero-now">
+          <span class="now-dot" aria-hidden="true"></span>
+          Currently enrolled in the PhD program at
+          <a href="https://www.svnit.ac.in/" target="_blank" rel="noopener">SVNIT Surat</a>.
+        </p>
+        </div>
+
+        <figure class="hero-photo-wrap">
+          <img class="hero-photo" src="assets/dp.jpg" alt="Portrait of Abhinav Joshi" width="900" height="1200" />
+        </figure>
+      </div>
+    </section>
+
+    <!-- RESEARCH -->
+    <section class="section" id="research">
+      <div class="section-head">
+        <p class="eyebrow">01 — Research</p>
+        <h2>Research</h2>
+      </div>
+      <p class="section-lede">
+        My work sits at the intersection of machine learning and the study of
+        how models learn. A fuller list of publications and preprints will
+        appear here as it develops.
+      </p>
+      <div id="research-container" class="cards"></div>
+    </section>
+
+    <!-- BLOGS -->
+    <section class="section" id="blogs">
+      <div class="section-head">
+        <p class="eyebrow">02 — Writing</p>
+        <h2>Blogs</h2>
+      </div>
+      <p class="section-lede">
+        Notes on research methodology and the craft of doing a PhD.
+      </p>
+      <div id="blogs-container" class="cards"></div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="section-head">
+        <p class="eyebrow">03 — Projects</p>
+        <h2>Projects</h2>
+      </div>
+      <div id="projects-container" class="cards"></div>
+    </section>
+
+    <!-- HONORS -->
+    <section class="section" id="honors">
+      <div class="section-head">
+        <p class="eyebrow">04 — Honors</p>
+        <h2>Honors &amp; Awards</h2>
+      </div>
+      <div id="honors-container" class="cards"></div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section class="section" id="timeline">
+      <div class="section-head">
+        <p class="eyebrow">05 — Timeline</p>
+        <h2>Experience &amp; Education</h2>
+      </div>
+      <div id="timeline-container" class="cards"></div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="section-head">
+        <p class="eyebrow">06 — Contact</p>
+        <h2>Get in touch</h2>
+      </div>
+      <div class="contact">
+        <div class="contact-top">
+          <p class="section-lede">
+            For research discussions or academic collaboration, I am happy to hear from you.
+          </p>
+          <dl class="contact-list">
+            <div><dt>Email</dt><dd><a href="mailto:abhinavjoshicse@gmail.com">abhinavjoshicse@gmail.com</a></dd></div>
+            <div><dt>Office</dt><dd>Research Lab, Department of Artificial Intelligence</dd></div>
+            <div><dt>Institution</dt><dd>SVNIT Surat, Gujarat, India</dd></div>
+            <div><dt>Hours</dt><dd>Mon – Fri · 2:00 – 4:00 PM</dd></div>
+          </dl>
+        </div>
+
+        <div class="contact-visuals">
+          <div class="qr-row">
+          <div class="c-card">
+            <a class="c-visual" href="https://www.linkedin.com/in/abhinavjoshi05/" target="_blank" rel="noopener" aria-label="Open LinkedIn profile">
+              <img src="assets/qr-linkedin.png" alt="QR code linking to Abhinav Joshi's LinkedIn" loading="lazy" />
+            </a>
+            <div class="c-cap"><span>LinkedIn</span><a href="https://www.linkedin.com/in/abhinavjoshi05/" target="_blank" rel="noopener" aria-label="Open LinkedIn">↗</a></div>
+          </div>
+
+          <div class="c-card">
+            <a class="c-visual" href="https://github.com/abhinavjoshicse" target="_blank" rel="noopener" aria-label="Open GitHub profile">
+              <img src="assets/qr-github.png" alt="QR code linking to Abhinav Joshi's GitHub" loading="lazy" />
+            </a>
+            <div class="c-cap"><span>GitHub</span><a href="https://github.com/abhinavjoshicse" target="_blank" rel="noopener" aria-label="Open GitHub">↗</a></div>
+          </div>
+
+          </div>
+
+          <div class="c-card c-card--map">
+            <iframe class="c-visual c-map" title="Map of SVNIT Surat"
+              src="https://www.google.com/maps?q=SVNIT%20Surat%2C%20Surat%2C%20Gujarat&output=embed"
+              loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <div class="c-cap"><span>SVNIT Surat</span><a href="https://www.google.com/maps?q=SVNIT+Surat" target="_blank" rel="noopener">Map ↗</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <span>© <span id="year"></span> Abhinav Joshi</span>
+    <span class="foot-visits">Visitors: <span id="visit-count">—</span></span>
+  </footer>
+
+  <script src="js/main.js?v=6"></script>
+  <script src="js/field.js?v=6"></script>
+</body>
+</html>

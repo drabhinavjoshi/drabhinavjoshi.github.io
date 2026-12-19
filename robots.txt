@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://abhinavjoshi1.github.io/info/sitemap.xml

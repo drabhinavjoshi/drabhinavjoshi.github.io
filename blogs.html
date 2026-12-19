@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Research methodology and PhD guidance by Abhinav Joshi." />
+    <title>Blog | Abhinav Joshi</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="canonical" id="canonicalLink" href="" />
+    <script type="application/ld+json" id="blogSchema"></script>
+
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Abhinav Joshi" />
+    <meta property="og:title" content="Blog | Abhinav Joshi" />
+    <meta property="og:description" content="Research methodology and PhD guidance by Abhinav Joshi." />
+    <meta property="og:url" content="https://abhinavjoshi1.github.io/info/blogs.html" />
+    <meta property="og:image" content="https://abhinavjoshi1.github.io/info/assets/og-default.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Blog | Abhinav Joshi" />
+    <meta name="twitter:description" content="Research methodology and PhD guidance by Abhinav Joshi." />
+    <meta name="twitter:image" content="https://abhinavjoshi1.github.io/info/assets/og-default.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css?v=8" />
+  </head>
+  <body>
+    <div class="blog-top">
+      <a href="/info/" class="back-link">← Back</a>
+      <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">◐</button>
+    </div>
+
+    <main class="blog-page">
+      <div id="content"></div>
+    </main>
+
+    <script src="js/marked.min.js"></script>
+    <script src="js/main.js?v=6"></script>
+    <script>
+      var params = new URLSearchParams(window.location.search);
+      var post = params.get("post");
+      var canonical = document.getElementById("canonicalLink");
+      if (post) canonical.href = window.location.origin + window.location.pathname + "?post=" + post;
+
+      if (!post) {
+        document.getElementById("content").innerText = "Post not found.";
+      } else {
+        fetch(post)
+          .then(function (res) { if (!res.ok) throw new Error("Not found"); return res.text(); })
+          .then(function (md) {
+            document.getElementById("content").innerHTML = marked.parse(md);
+            var h1 = document.querySelector("#content h1");
+            var title = h1 ? h1.innerText : "Blog | Abhinav Joshi";
+            var desc = title + " — Research methodology and PhD guidance by Abhinav Joshi.";
+            document.title = title + " | Abhinav Joshi";
+            var md1 = document.querySelector('meta[name="description"]'); if (md1) md1.content = desc;
+            document.querySelector('meta[property="og:title"]').content = title;
+            document.querySelector('meta[property="og:description"]').content = desc;
+            document.querySelector('meta[property="og:url"]').content = window.location.href;
+            document.querySelector('meta[name="twitter:title"]').content = title;
+            document.querySelector('meta[name="twitter:description"]').content = desc;
+            var schemaEl = document.getElementById("blogSchema");
+            if (schemaEl) schemaEl.textContent = JSON.stringify({
+              "@context": "https://schema.org", "@type": "BlogPosting", headline: title,
+              author: { "@type": "Person", name: "Abhinav Joshi" },
+              publisher: { "@type": "Person", name: "Abhinav Joshi" },
+              mainEntityOfPage: window.location.href
+            });
+          })
+          .catch(function () { document.getElementById("content").innerText = "Failed to load post."; });
+      }
+    </script>
+  </body>
+</html>
